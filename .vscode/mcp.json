@@ -1,0 +1,14 @@
+{
+	"servers": {
+		"my-local-weather-server": {
+			"type": "stdio",
+			"command": "npx",
+			"args": [
+				"-y",
+				"tsx",
+				"main.ts"
+			]
+		}
+	},
+	"inputs": []
+}
